@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Details | CampusConnect</title>
+    <link rel="stylesheet" href="/css/styles.css">
+<link rel="stylesheet" href="/css/event-details.css">
+</head>
+<body>
+
+    <nav class="navbar">
+
+    <div class="logo">CampusConnect</div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#events">Events</a></li>
+        <li><a href="/#about">About</a></li>
+    </ul>
+
+    <div class="nav-buttons" id="navButtons">
+        <button class="login-btn" onclick="window.location.href='/login'">Login</button>
+        <button class="register-btn" onclick="window.location.href='/register'">Register</button>
+    </div>
+
+</nav>
+
+    <main class="event-details-page">
+        <div class="section-heading">
+            <h1>Event Details</h1>
+            <p>Explore everything you need to know about this event.</p>
+        </div>
+
+        <div id="eventDetails">
+            <p>Loading event details...</p>
+        </div>
+
+        <a href="/" class="event-btn back-button">Back to Events</a>
+    </main>
+
+    <script src="/js/event-details.js"></script>
+
+</body>
+</html>

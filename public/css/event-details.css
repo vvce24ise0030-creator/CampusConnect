@@ -1,0 +1,67 @@
+/* Event Details Page */
+
+.event-details-page {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.event-details-page h1 {
+    margin-bottom: 10px;
+}
+
+.event-details-page h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.event-details-page p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.event-details-page .back-button {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+}
+/* Event Registration Button */
+
+.event-register-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.event-register-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.event-register-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.event-register-btn.cancel-btn {
+    background-color: #e74c3c;
+}
+
+.event-register-btn.cancel-btn:hover {
+    background-color: #c0392b;
+}
+
+#registrationMessage {
+    margin-top: 15px;
+    font-weight: 500;
+}

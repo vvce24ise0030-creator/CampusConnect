@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusConnect</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+
+        <div class="logo">CampusConnect</div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+      <div class="nav-buttons" id="navButtons">
+    <button class="login-btn" onclick="window.location.href='/login'">Login</button>
+    <button class="register-btn" onclick="window.location.href='/register'">Register</button>
+</div>
+
+    </nav>
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+
+        <h1>Welcome to CampusConnect</h1>
+
+        <p>Discover events, connect with students and get involved in campus life.</p>
+
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section" id="events">
+
+        <div class="section-heading">
+            <h2>Explore Events</h2>
+            <p>Discover what's happening around your campus.</p>
+        </div>
+
+        <!-- Categories -->
+        <div class="categories">
+            <!-- Event Search -->
+<div class="event-search">
+    <input
+        type="text"
+        id="eventSearch"
+        placeholder="Search events by name, category or venue..."
+    >
+</div>
+
+            <div class="category-list">
+
+                <button class="category-btn active" data-category="All">All</button>
+
+                <button class="category-btn" data-category="Technical">Technical</button>
+
+                <button class="category-btn" data-category="Cultural">Cultural</button>
+
+                <button class="category-btn" data-category="Sports">Sports</button>
+
+                <button class="category-btn" data-category="Workshop">Workshop</button>
+
+            </div>
+
+        </div>
+
+        <!-- Dynamic Event Cards -->
+        <div class="event-grid" id="eventsContainer">
+
+            <!-- Events will be loaded from MySQL -->
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="events-section" id="about">
+
+        <div class="section-heading">
+            <h2>About CampusConnect</h2>
+            <p>
+                CampusConnect makes it easier for students to discover,
+                explore and participate in college events and activities.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>CampusConnect</h2>
+
+        <p>Connecting students through campus events and activities.</p>
+
+        <p class="copyright">
+            &copy; 2026 CampusConnect. All rights reserved.
+        </p>
+
+    </footer>
+
+    <script src="/js/script.js"></script>
+
+</body>
+</html>

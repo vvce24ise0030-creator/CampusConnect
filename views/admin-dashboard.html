@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | CampusConnect</title>
+
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">CampusConnect</div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/admin-dashboard">Dashboard</a></li>
+        </ul>
+
+        <button id="logoutBtn" class="admin-logout-btn">Logout</button>
+    </nav>
+
+    <!-- Dashboard Header -->
+    <main class="admin-container">
+
+        <div class="admin-heading">
+            <h1>Admin Dashboard</h1>
+            <p>Manage your college events and activities.</p>
+        </div>
+
+        <!-- Statistics Cards -->
+        <section class="admin-stats">
+
+            <div class="stat-card">
+                <h3>Total Events</h3>
+                <p id="totalEvents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Registrations</h3>
+                <p id="totalRegistrations">0</p>
+            </div>
+
+        </section>
+
+        <!-- Event Management -->
+        <section class="admin-events">
+
+            <div class="admin-section-heading">
+                <h2>Manage Events</h2>
+
+                <button id="addEventBtn" class="admin-add-btn">
+                    + Add New Event
+                </button>
+            </div>
+            <!-- Add Event Form -->
+
+<form id="addEventForm" class="add-event-form" hidden>
+
+    <h3>Add New Event</h3>
+
+    <div class="form-group">
+        <label for="eventTitle">Event Title</label>
+        <input type="text" id="eventTitle" required maxlength="150">
+    </div>
+
+    <div class="form-group">
+        <label for="eventDescription">Description</label>
+        <textarea id="eventDescription" rows="4"></textarea>
+    </div>
+
+    <div class="form-group">
+        <label for="eventCategory">Category</label>
+        <select id="eventCategory" required>
+            <option value="">Select Category</option>
+            <option value="Technical">Technical</option>
+            <option value="Cultural">Cultural</option>
+            <option value="Sports">Sports</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Other">Other</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="eventDate">Event Date</label>
+        <input type="date" id="eventDate" required>
+    </div>
+
+    <div class="form-group">
+        <label for="eventTime">Event Time</label>
+        <input type="time" id="eventTime">
+    </div>
+
+    <div class="form-group">
+        <label for="eventVenue">Venue</label>
+        <input type="text" id="eventVenue" required maxlength="150">
+    </div>
+
+    <div class="form-group">
+        <label for="eventCapacity">Maximum Capacity</label>
+        <input type="number" id="eventCapacity" min="1">
+    </div>
+
+    <div class="form-actions">
+        <button type="submit" class="admin-add-btn">Save Event</button>
+        <button type="button" id="cancelEventBtn" class="cancel-btn">Cancel</button>
+    </div>
+
+    <p id="eventFormMessage"></p>
+
+</form>
+
+            <div id="adminEventsContainer">
+                <p>Loading events...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/js/admin.js"></script>
+
+</body>
+</html>
